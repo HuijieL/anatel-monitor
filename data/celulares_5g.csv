@@ -1,6 +1,5 @@
 NumeroHomologacao;DataEmissaoHomologacao;TipodeProduto;Modelo;NomeComercial;ModoOperacao5G;Fabricante
 238752300953;2024-02-27;Telefone Móvel Celular;SM-M156B/DSN;;Ambos (SA / NSA);Samsung Electronics Co Ltd.
-238392314550;2026-07-21;Telefone Móvel Celular;23124RN87G;Redmi 13C 5G;Standalone (SA);Xiaomi Communications Co., Ltd.
 235492300953;2024-02-09;Telefone Móvel Celular;SM-A556E/DS;;Ambos (SA / NSA);Samsung Electronics Co Ltd.
 235482300953;2024-02-26;Telefone Móvel Celular;SM-A356E/DS;;Ambos (SA / NSA);Samsung Electronics Co Ltd.
 228762300953;2024-02-27;Telefone Móvel Celular;SM-M556B/DS;;Ambos (SA / NSA);Samsung Electronics Co Ltd.
@@ -37,7 +36,7 @@ NumeroHomologacao;DataEmissaoHomologacao;TipodeProduto;Modelo;NomeComercial;Modo
 175412314550;2024-06-10;Telefone Móvel Celular;2312DRA50G;Redmi Note 13 Pro 5G;Ambos (SA / NSA);Xiaomi Communications Co., Ltd.
 174942000953;2022-04-14;Telefone Móvel Celular;SM-A526B/DS;;Non-standalone (NSA);Samsung Electronics Co Ltd.
 174352000953;2022-03-30;Telefone Móvel Celular;SM-A326B/DS;;Non-standalone (NSA);Samsung Electronics Co Ltd.
-174092200330;2024-09-13;Telefone Móvel Celular;XT2335-1;moto g53 5G;Ambos (SA / NSA);Motorola Mobility LLC
+174092200330;2026-12-03;Telefone Móvel Celular;XT2335-1;moto g53 5G;Ambos (SA / NSA);Motorola Mobility LLC
 171892200953;2023-07-13;Telefone Móvel Celular;SM-A146M/DS;;Ambos (SA / NSA);Samsung Electronics Co Ltd.
 171532200953;2024-06-15;Telefone Móvel Celular;SM-S918B/DS;;Ambos (SA / NSA);Samsung Electronics Co Ltd.
 171522200953;2024-07-04;Telefone Móvel Celular;SM-S911B/DS;;Ambos (SA / NSA);Samsung Electronics Co Ltd.
@@ -68,7 +67,6 @@ NumeroHomologacao;DataEmissaoHomologacao;TipodeProduto;Modelo;NomeComercial;Modo
 128972100953;2022-04-04;Telefone Móvel Celular;SM-M526B/DS;;Non-standalone (NSA);Samsung Electronics Co Ltd.
 127832301993;2025-12-19;Telefone Móvel Celular;A3102;iPhone 15 Pro;Ambos (SA / NSA);Apple Inc.
 127822301993;2025-12-19;Telefone Móvel Celular;A3106;iPhone 15 Pro Max;Ambos (SA / NSA);Apple Inc.
-127582301993;2025-09-15;Telefone Móvel Celular;A3094;iPhone 15 Plus;Ambos (SA / NSA);Apple Inc.
 127572301993;2025-12-11;Telefone Móvel Celular;A3090;iPhone 15;Ambos (SA / NSA);Apple Inc.
 124652100330;2022-04-06;Telefone Móvel Celular;XT2169-1;Moto G71;Non-standalone (NSA);Motorola Mobility LLC
 123142003109;2021-02-10;Telefone Móvel Celular;ZS670KS;Zenfone 7;Ambos (SA / NSA);Asustek Computer Inc.
@@ -81,9 +79,7 @@ NumeroHomologacao;DataEmissaoHomologacao;TipodeProduto;Modelo;NomeComercial;Modo
 115312000330;2022-05-10;Telefone Móvel Celular;XT2075-3;Motorola Moto G 5G Plus;Non-standalone (NSA);Motorola Mobility LLC
 113482109185;2022-05-20;Telefone Móvel Celular;2109119DG;;Ambos (SA / NSA);Xiaomi Communications Co., Ltd.
 113002314862;2023-08-17;Telefone Móvel Celular;CPH2531;;Ambos (SA / NSA);Guangdong OPPO Mobile  Telecommunications Co., Ltd
-112752101993;2025-09-24;Telefone Móvel Celular;A2628;iPhone 13 mini;Ambos (SA / NSA);Apple Inc.
-112732101993;2025-09-24;Telefone Móvel Celular;A2638;iPhone 13 Pro;Ambos (SA / NSA);Apple Inc.
-112722101993;2025-09-24;Telefone Móvel Celular;A2633;iPhone 13;Ambos (SA / NSA);Apple Inc.
+112752101993;2026-12-03;Telefone Móvel Celular;A2628;iPhone 13 mini;Ambos (SA / NSA);Apple Inc.
 112432101993;2025-09-24;Telefone Móvel Celular;A2643;iPhone 13 Pro Max;Ambos (SA / NSA);Apple Inc.
 111982413366;2025-04-02;Telefone Móvel Celular;RMX5070;;Ambos (SA / NSA);Realme Chongqing Mobile Telecommunications Corp.,
 111532203109;2022-10-21;Telefone Móvel Celular;AI2202;Zenfone 9;Ambos (SA / NSA);Asustek Computer Inc.
@@ -102,8 +98,7 @@ NumeroHomologacao;DataEmissaoHomologacao;TipodeProduto;Modelo;NomeComercial;Modo
 110132400330;2025-11-21;Telefone Móvel Celular;XT2553-1;motorola razr 60;Ambos (SA / NSA);Motorola Mobility LLC
 110092413366;2025-05-09;Telefone Móvel Celular;RMX5056;;Ambos (SA / NSA);Realme Chongqing Mobile Telecommunications Corp.,
 110062000953;2022-05-11;Telefone Móvel Celular;SM-F916B;Galaxy Z Fold2 5G;Non-standalone (NSA);Samsung Electronics Co Ltd.
-109872201993;2024-09-13;Telefone Móvel Celular;A2886;iPhone 14 Plus;Ambos (SA / NSA);Apple Inc.
-109862201993;2024-09-13;Telefone Móvel Celular;A2882;iPhone 14;Ambos (SA / NSA);Apple Inc.
+109862201993;2026-12-04;Telefone Móvel Celular;A2882;iPhone 14;Ambos (SA / NSA);Apple Inc.
 109372414550;2025-09-03;Telefone Móvel Celular;2412DPC0AG;POCO X7 Pro 5G;Ambos (SA / NSA);Xiaomi Communications Co., Ltd.
 109032400330;2025-09-15;Telefone Móvel Celular;XT2505-3;motorola edge 60;Ambos (SA / NSA);Motorola Mobility LLC
 108992400330;2025-06-23;Telefone Móvel Celular;XT2503-1;motorola edge 60 fusion;Ambos (SA / NSA);Motorola Mobility LLC
@@ -155,22 +150,22 @@ NumeroHomologacao;DataEmissaoHomologacao;TipodeProduto;Modelo;NomeComercial;Modo
 083372500330;2026-06-24;Telefone Móvel Celular;XT2651-1;motorola razr fold;Ambos (SA / NSA);Motorola Mobility LLC
 083282003109;2021-02-09;Telefone Móvel Celular;ZS661KS;ROG Phone 3;Ambos (SA / NSA);Asustek Computer Inc.
 082162100330;2022-05-20;Telefone Móvel Celular;XT2153-1;Motorola Edge 20 Pro;Non-standalone (NSA);Motorola Mobility LLC
-082152518234;2026-03-12;Telefone Móvel Celular;USM001;FOSSIBOT F105;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
-082152518234;2026-03-12;Telefone Móvel Celular;USM001;FOSSIBOT F109;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
-082152518234;2026-03-12;Telefone Móvel Celular;USM001;FOSSIBOT F109S;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
-082152518234;2026-03-12;Telefone Móvel Celular;USM001;FOSSIBOT s3;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
-082152518234;2026-03-12;Telefone Móvel Celular;USM001;FOSSIBOT S5;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
-082152518234;2026-03-12;Telefone Móvel Celular;USM001;FOSSIBOT S7;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
-082152518234;2026-03-12;Telefone Móvel Celular;USM001;OUKITEL C69;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
-082152518234;2026-03-12;Telefone Móvel Celular;USM001;OUKITEL WP36;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
-082152518234;2026-03-12;Telefone Móvel Celular;USM001;OUKITEL WP52;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
-082152518234;2026-03-12;Telefone Móvel Celular;USM001;OUKITEL WP53;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
-082152518234;2026-03-12;Telefone Móvel Celular;USM001;OUKITEL WP60;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
+082152518234;2026-12-03;Telefone Móvel Celular;USM001;FOSSIBOT F105;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
+082152518234;2026-12-03;Telefone Móvel Celular;USM001;FOSSIBOT F109;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
+082152518234;2026-12-03;Telefone Móvel Celular;USM001;FOSSIBOT F109S;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
+082152518234;2026-12-03;Telefone Móvel Celular;USM001;FOSSIBOT s3;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
+082152518234;2026-12-03;Telefone Móvel Celular;USM001;FOSSIBOT S5;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
+082152518234;2026-12-03;Telefone Móvel Celular;USM001;FOSSIBOT S7;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
+082152518234;2026-12-03;Telefone Móvel Celular;USM001;OUKITEL C69;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
+082152518234;2026-12-03;Telefone Móvel Celular;USM001;OUKITEL WP36;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
+082152518234;2026-12-03;Telefone Móvel Celular;USM001;OUKITEL WP52;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
+082152518234;2026-12-03;Telefone Móvel Celular;USM001;OUKITEL WP53;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
+082152518234;2026-12-03;Telefone Móvel Celular;USM001;OUKITEL WP60;Non-standalone (NSA);URANYX INDUSTRIES LIMITED
 082112514862;2026-04-28;Telefone Móvel Celular;CPH2791;;Ambos (SA / NSA);Guangdong OPPO Mobile  Telecommunications Co., Ltd
 082002500330;2026-09-24;Telefone Móvel Celular;XT2605-3;motorola edge 70 fusion;Ambos (SA / NSA);Motorola Mobility LLC
 082002500330;2026-09-24;Telefone Móvel Celular;XT2605-5;motorola edge 70 fusion plus;Ambos (SA / NSA);Motorola Mobility LLC
 081992100330;2022-05-10;Telefone Móvel Celular;XT2143-1;Motorola Edge 20;Ambos (SA / NSA);Motorola Mobility LLC
-081692501993;2026-03-05;Telefone Móvel Celular;A3634;iPhone 17e;Ambos (SA / NSA);Apple Inc.
+081692501993;2026-12-03;Telefone Móvel Celular;A3634;iPhone 17e;Ambos (SA / NSA);Apple Inc.
 081582515801;2026-09-02;Telefone Móvel Celular;MTN-NX3;Magic8 Lite;Ambos (SA / NSA);Honor Device Co., Ltd
 081502207600;2022-10-04;Telefone Móvel Celular;T776H;TCL 30 5G;Ambos (SA / NSA);TCL Communication LTD
 081252200330;2024-08-14;Telefone Móvel Celular;XT2243-1;moto edge 30 fusion;Ambos (SA / NSA);Motorola Mobility LLC
@@ -191,24 +186,20 @@ NumeroHomologacao;DataEmissaoHomologacao;TipodeProduto;Modelo;NomeComercial;Modo
 075912509185;2026-09-02;Telefone Móvel Celular;2510DPC44G;POCO F8 Pro;Ambos (SA / NSA);Xiaomi Communications Co., Ltd.
 074192609185;2026-08-31;Telefone Móvel Celular;26062RN92G;;Ambos (SA / NSA);Xiaomi Communications Co., Ltd.
 074042500953;2026-01-29;Telefone Móvel Celular;SM-S942B/DS;;Standalone (SA);Samsung Electronics Co Ltd.
-073462401654;2025-04-16;Telefone Móvel Celular;CT47X1N;;Ambos (SA / NSA);Honeywell International Inc.
+073462401654;2026-12-04;Telefone Móvel Celular;CT47X1N;;Ambos (SA / NSA);Honeywell International Inc.
 073182500953;2026-03-03;Telefone Móvel Celular;SM-S947B/DS;;Standalone (SA);Samsung Electronics Co Ltd.
 073162500953;2026-02-19;Telefone Móvel Celular;SM-A576B/DS;;Standalone (SA);Samsung Electronics Co Ltd.
 072632500953;2025-12-19;Telefone Móvel Celular;SM-S948B/DS;;Ambos (SA / NSA);Samsung Electronics Co Ltd.
 071332400953;2024-09-09;Telefone Móvel Celular;SM-S721B/DS;;Ambos (SA / NSA);Samsung Electronics Co Ltd.
 071302100330;2022-05-20;Telefone Móvel Celular;XT2149-1;Motorola Moto G50 5G;Non-standalone (NSA);Motorola Mobility LLC
-071122400330;2024-11-28;Telefone Móvel Celular;XT2435-1;moto g55 5G;Ambos (SA / NSA);Motorola Mobility LLC
-071042400330;2024-12-11;Telefone Móvel Celular;XT2433-1;moto g35 5G;Ambos (SA / NSA);Motorola Mobility LLC
-071042400330;2024-12-11;Telefone Móvel Celular;XT2433-2;moto g35 5G;Ambos (SA / NSA);Motorola Mobility LLC
+071122400330;2026-11-24;Telefone Móvel Celular;XT2435-1;moto g55 5G;Ambos (SA / NSA);Motorola Mobility LLC
 070862103109;2021-11-26;Telefone Móvel Celular;ZS590KS;Zenfone 8;Ambos (SA / NSA);Asustek Computer Inc.
 070802407600;2024-11-04;Telefone Móvel Celular;T803E;;Ambos (SA / NSA);TCL Communication LTD
 070682500330;2026-06-24;Telefone Móvel Celular;XT2655-1;motorola razr 70 ultra;Ambos (SA / NSA);Motorola Mobility LLC
 070082413366;2024-10-02;Telefone Móvel Celular;RMX5000;;Ambos (SA / NSA);Realme Chongqing Mobile Telecommunications Corp.,
 069952609185;2026-09-19;Telefone Móvel Celular;2609FRA74G;;Ambos (SA / NSA);Xiaomi Communications Co., Ltd.
-069842400330;2024-12-12;Telefone Móvel Celular;XT2409-2;motorola edge 50 neo;Ambos (SA / NSA);Motorola Mobility LLC
+069842400330;2026-11-24;Telefone Móvel Celular;XT2409-2;motorola edge 50 neo;Ambos (SA / NSA);Motorola Mobility LLC
 069412500330;2026-05-04;Telefone Móvel Celular;XT2657-1;Motorola razr 70;Ambos (SA / NSA);Motorola Mobility LLC
-068432401993;2024-12-10;Telefone Móvel Celular;A3290;iPhone 16 Plus;Ambos (SA / NSA);Apple Inc.
-068402401993;2024-12-10;Telefone Móvel Celular;A3287;iPhone 16;Ambos (SA / NSA);Apple Inc.
 068242513366;2025-12-12;Telefone Móvel Celular;RMX5253;;Ambos (SA / NSA);Realme Chongqing Mobile Telecommunications Corp.,
 068102401993;2024-09-18;Telefone Móvel Celular;A3296;;Ambos (SA / NSA);Apple Inc.
 068092400953;2024-10-07;Telefone Móvel Celular;SM-A166M/DS;;Ambos (SA / NSA);Samsung Electronics Co Ltd.
@@ -221,7 +212,6 @@ NumeroHomologacao;DataEmissaoHomologacao;TipodeProduto;Modelo;NomeComercial;Modo
 066622513713;2025-11-24;Telefone Móvel Celular;KM9;TECNO POVA Slim 5G;Ambos (SA / NSA);TECNO MOBILE LIMITED
 065862500330;2026-04-14;Telefone Móvel Celular;XT2621-1;Moto g67;Ambos (SA / NSA);Motorola Mobility LLC
 065862500330;2026-04-14;Telefone Móvel Celular;XT2621-3;Moto g77;Ambos (SA / NSA);Motorola Mobility LLC
-065652400330;2024-11-04;Telefone Móvel Celular;XT2407-2;Motorola edge 50;Ambos (SA / NSA);Motorola Mobility LLC
 065332416292;2024-06-17;Telefone Móvel Celular;LFi FIVE;Smart Phone;Ambos (SA / NSA);LYOTECH LABS LLC
 065332416292;2024-06-17;Telefone Móvel Celular;LFi FOUR;Smart Phone;Ambos (SA / NSA);LYOTECH LABS LLC
 065332416292;2024-06-17;Telefone Móvel Celular;LFi ONE;Smart Phone;Ambos (SA / NSA);LYOTECH LABS LLC
@@ -231,7 +221,6 @@ NumeroHomologacao;DataEmissaoHomologacao;TipodeProduto;Modelo;NomeComercial;Modo
 065332416292;2024-06-17;Telefone Móvel Celular;LIFi THREE;Smart Phone;Ambos (SA / NSA);LYOTECH LABS LLC
 064752414862;2024-07-19;Telefone Móvel Celular;CPH2625;OPPO Reno12 5G;Ambos (SA / NSA);Guangdong OPPO Mobile  Telecommunications Co., Ltd
 064692615156;2026-08-18;Telefone Móvel Celular;X6896;;Ambos (SA / NSA);INFINIX MOBILITY LIMITED
-064302400330;2026-07-16;Telefone Móvel Celular;XT2453-1;Motorola razr 50;Ambos (SA / NSA);Motorola Mobility LLC
 063822607600;2026-10-07;Telefone Móvel Celular;T852K;TCL P80 PRO;Standalone (SA);TCL Communication LTD
 063812607600;2026-10-06;Telefone Móvel Celular;T853K;TCL P80;Standalone (SA);TCL Communication LTD
 063792607600;2026-10-07;Telefone Móvel Celular;T952K;TCL P80 Ultra;Standalone (SA);TCL Communication LTD
@@ -279,8 +268,8 @@ NumeroHomologacao;DataEmissaoHomologacao;TipodeProduto;Modelo;NomeComercial;Modo
 051152200953;2022-05-09;Telefone Móvel Celular;SM-A136M/DS;;Ambos (SA / NSA);Samsung Electronics Co Ltd.
 051002313713;2023-05-26;Telefone Móvel Celular;KI8;SPARK 10 5G;Ambos (SA / NSA);TECNO MOBILE LIMITED
 049692517361;2026-07-15;Telefone Móvel Celular;J2502;JOVI T1 5G;Ambos (SA / NSA);Vivo Mobile Communication Co., Ltd
-048302616471;2026-07-07;Telefone Móvel Celular;NX809J;REDMAGIC 11 Pro;Ambos (SA / NSA);Nubia Technology Co., Ltd.
-048302616471;2026-07-07;Telefone Móvel Celular;NX809J;REDMAGIC 11S Pro;Ambos (SA / NSA);Nubia Technology Co., Ltd.
+048302616471;2026-12-03;Telefone Móvel Celular;NX809J;REDMAGIC 11 Pro;Ambos (SA / NSA);Nubia Technology Co., Ltd.
+048302616471;2026-12-03;Telefone Móvel Celular;NX809J;REDMAGIC 11S Pro;Ambos (SA / NSA);Nubia Technology Co., Ltd.
 048082515156;2025-11-21;Telefone Móvel Celular;X6873;;Ambos (SA / NSA);INFINIX MOBILITY LIMITED
 047712400953;2024-05-16;Telefone Móvel Celular;SM-F741B;;Ambos (SA / NSA);Samsung Electronics Co Ltd.
 047492109185;2021-11-24;Telefone Móvel Celular;M2103K19G;;Ambos (SA / NSA);Xiaomi Communications Co., Ltd.
@@ -297,7 +286,7 @@ NumeroHomologacao;DataEmissaoHomologacao;TipodeProduto;Modelo;NomeComercial;Modo
 043392514550;2025-12-11;Telefone Móvel Celular;2508CRN2BE;Redmi 15C 5G;Ambos (SA / NSA);Xiaomi Communications Co., Ltd.
 043212509185;2025-09-09;Telefone Móvel Celular;2506BPN68G;Xiaomi 15T Pro 5G;Ambos (SA / NSA);Xiaomi Communications Co., Ltd.
 042202415801;2024-09-24;Telefone Móvel Celular;ALI-NX1;Magic6 Lite;Ambos (SA / NSA);Honor Device Co., Ltd
-040032200330;2024-08-14;Telefone Móvel Celular;XT2225-1;moto g82 5G;Ambos (SA / NSA);Motorola Mobility LLC
+040032200330;2026-12-03;Telefone Móvel Celular;XT2225-1;moto g82 5G;Ambos (SA / NSA);Motorola Mobility LLC
 039322513366;2025-10-02;Telefone Móvel Celular;RMX5111;;Ambos (SA / NSA);Realme Chongqing Mobile Telecommunications Corp.,
 039142609185;2026-05-20;Telefone Móvel Celular;2602BPC18G;;Ambos (SA / NSA);Xiaomi Communications Co., Ltd.
 038612600953;2026-08-19;Telefone Móvel Celular;SM-S741B/DS;;Standalone (SA);Samsung Electronics Co Ltd.
@@ -309,14 +298,14 @@ NumeroHomologacao;DataEmissaoHomologacao;TipodeProduto;Modelo;NomeComercial;Modo
 036792501993;2025-09-15;Telefone Móvel Celular;A3517;iPhone Air;Ambos (SA / NSA);Apple Inc.
 036662514862;2025-10-28;Telefone Móvel Celular;CPH2743;OPPO Reno 14F 5G;Ambos (SA / NSA);Guangdong OPPO Mobile  Telecommunications Co., Ltd
 036662514862;2025-10-28;Telefone Móvel Celular;CPH2743;OPPO Reno14 F Dark Side Limited Edition;Ambos (SA / NSA);Guangdong OPPO Mobile  Telecommunications Co., Ltd
-036392501993;2026-06-12;Telefone Móvel Celular;A3526;iPhone 17 Pro Max;Ambos (SA / NSA);Apple Inc.
-036332501993;2026-06-12;Telefone Móvel Celular;A3523;iPhone 17 Pro;Ambos (SA / NSA);Apple Inc.
+036392501993;2026-12-03;Telefone Móvel Celular;A3526;iPhone 17 Pro Max;Ambos (SA / NSA);Apple Inc.
+036332501993;2026-12-03;Telefone Móvel Celular;A3523;iPhone 17 Pro;Ambos (SA / NSA);Apple Inc.
 035972413366;2024-06-03;Telefone Móvel Celular;RMX3851;;Ambos (SA / NSA);Realme Chongqing Mobile Telecommunications Corp.,
-035712200330;2024-08-14;Telefone Móvel Celular;XT2223-2;moto g62 5G;Ambos (SA / NSA);Motorola Mobility LLC
+035712200330;2026-12-03;Telefone Móvel Celular;XT2223-2;moto g62 5G;Ambos (SA / NSA);Motorola Mobility LLC
 034962500953;2026-09-03;Telefone Móvel Celular;SM-S731B/DS;;Ambos (SA / NSA);Samsung Electronics Co Ltd.
 034932608726;2026-10-05;Telefone Móvel Celular;TCX01G;TC701;Standalone (SA);Zebra Technologies Corporation
-034922608726;2026-08-14;Telefone Móvel Celular;TC101B;TC101;Standalone (SA);Zebra Technologies Corporation
-034922608726;2026-08-14;Telefone Móvel Celular;TC101B;TC101W;Standalone (SA);Zebra Technologies Corporation
+034922608726;2026-12-03;Telefone Móvel Celular;TC101B;TC101;Standalone (SA);Zebra Technologies Corporation
+034922608726;2026-12-03;Telefone Móvel Celular;TC101B;TC101W;Standalone (SA);Zebra Technologies Corporation
 034442513366;2025-09-17;Telefone Móvel Celular;RMX5101;;Ambos (SA / NSA);Realme Chongqing Mobile Telecommunications Corp.,
 034382513366;2025-08-25;Telefone Móvel Celular;RMX5106;;Ambos (SA / NSA);Realme Chongqing Mobile Telecommunications Corp.,
 034282500330;2025-12-29;Telefone Móvel Celular;XT2509-1;Motorola edge 60 neo;Ambos (SA / NSA);Motorola Mobility LLC
@@ -381,11 +370,11 @@ NumeroHomologacao;DataEmissaoHomologacao;TipodeProduto;Modelo;NomeComercial;Modo
 004312200953;2022-03-09;Telefone Móvel Celular;SM-A226BR/DSN;;Non-standalone (NSA);Samsung Electronics Co Ltd.
 004002213366;2022-03-07;Telefone Móvel Celular;RMX3301;(realme GT 2 Pro);Ambos (SA / NSA);Realme Chongqing Mobile Telecommunications Corp.,
 003792000330;2022-02-11;Telefone Móvel Celular;XT2061-3;Motorola Edge Plus;Non-standalone (NSA);Motorola Mobility LLC
-003302600330;2026-06-24;Telefone Móvel Celular;XT2625-1;moto g47;Ambos (SA / NSA);Motorola Mobility LLC
+003302600330;2026-12-03;Telefone Móvel Celular;XT2625-1;moto g47;Ambos (SA / NSA);Motorola Mobility LLC
 003172414862;2026-04-17;Telefone Móvel Celular;CPH2603;OPPO Reno11 F 5G;Ambos (SA / NSA);Guangdong OPPO Mobile  Telecommunications Co., Ltd
 003132414862;2026-04-28;Telefone Móvel Celular;CPH2557;OPPO A79 5G;Ambos (SA / NSA);Guangdong OPPO Mobile  Telecommunications Co., Ltd
-002952617361;2026-03-12;Telefone Móvel Celular;J2508;;Ambos (SA / NSA);Vivo Mobile Communication Co., Ltd
-002952617361;2026-03-12;Telefone Móvel Celular;J2508;JOVI Y21 5G;Ambos (SA / NSA);Vivo Mobile Communication Co., Ltd
+002952617361;2026-12-03;Telefone Móvel Celular;J2508;;Ambos (SA / NSA);Vivo Mobile Communication Co., Ltd
+002952617361;2026-12-03;Telefone Móvel Celular;J2508;JOVI Y21 5G;Ambos (SA / NSA);Vivo Mobile Communication Co., Ltd
 002852413366;2024-05-13;Telefone Móvel Celular;RMX3999;;Ambos (SA / NSA);Realme Chongqing Mobile Telecommunications Corp.,
 002822200953;2022-03-09;Telefone Móvel Celular;SM-A736B/DS;;Ambos (SA / NSA);Samsung Electronics Co Ltd.
 001812500953;2025-04-28;Telefone Móvel Celular;SM-S937B/DS;;Ambos (SA / NSA);Samsung Electronics Co Ltd.
